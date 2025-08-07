@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unique Owl Carousel Slider</title>
+
+  <!-- Owl Carousel CSS -->
+  <link rel="stylesheet" href="OwlCarousel2-2.3.4/dist/assets/owl.carousel.min.css">
+  <link rel="stylesheet" href="OwlCarousel2-2.3.4/dist/assets/owl.theme.default.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="slider-wrapper">
+    <div class="owl-carousel owl-theme">
+
+      <div class="slide item">
+        <img src="images/image1.jpeg" alt="Image 1" />
+        <div class="overlay">
+          <h2>Explore Nature</h2>
+          <button>Discover</button>
+        </div>
+      </div>
+
+      <div class="slide item">
+        <img src="images/image2.jpg" alt="Image 2" />
+        <div class="overlay">
+          <h2>Feel the Adventure</h2>
+          <button>Start Now</button>
+        </div>
+      </div>
+
+      <div class="slide item">
+        <img src="images/image3.jpg" alt="Image 3" />
+        <div class="overlay">
+          <h2>Capture the Moment</h2>
+          <button>View Gallery</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/jquery-3.7.1.js"></script>
+  <script src="OwlCarousel2-2.3.4/dist/owl.carousel.min.js"></script>
+  <script>
+    $(document).ready(function(){
+      $(".owl-carousel").owlCarousel({
+        loop: true,
+        margin: 0,
+        nav: true,
+        dots: true,
+        autoplay: true,
+        autoplayTimeout: 4000,
+        animateOut: 'fadeOut',
+        animateIn: 'zoomIn',
+        items: 1,
+        navText: ["<",">"]
+      });
+    });
+  </script>
+
+</body>
+</html>
